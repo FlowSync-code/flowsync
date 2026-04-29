@@ -4,6 +4,14 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
+The primary product is **FlowSync** — a marketing landing page for "Work Smarter, Ship Faster. FlowSync unifies your team's tasks, analytics, and automations in one stunning workspace." The source is mirrored to GitHub at `https://github.com/FlowSync-code/flowsync` using the `GITHUB_TOKEN` secret.
+
+## Artifacts
+
+- `artifacts/flowsync` — React + Vite landing page, served at `/`.
+- `artifacts/api-server` — Express API stub, served at `/api`.
+- `artifacts/mockup-sandbox` — Canvas/component prototyping sandbox, served at `/__mockup`.
+
 ## Stack
 
 - **Monorepo tool**: pnpm workspaces
